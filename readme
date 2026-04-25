@@ -1,0 +1,20 @@
+# Responsive Portfolio Showcase
+
+This project is a responsive portfolio website built using HTML, CSS, and Bootstrap. It showcases a personal frontend developer portfolio with a hero section, featured work using CSS Grid, and a portfolio gallery using Bootstrap Grid.
+
+The layout is fully responsive across mobile, tablet, and desktop devices, using Bootstrap breakpoints and custom media queries. It demonstrates key frontend skills including CSS Grid, Bootstrap Grid System, and responsive web design.
+
+## Features
+- Responsive Navbar
+- Hero Section
+- CSS Grid Featured Work
+- Bootstrap Portfolio Cards (6 items)
+- Contact Form
+- Mobile Responsive Design
+
+## Technologies Used
+HTML, CSS, Bootstrap 5
+
+## Author
+Zainab
+Frontend Developer
